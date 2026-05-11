@@ -1,0 +1,10 @@
+bin/
+obj/
+*.log
+Logs/
+connection_string.env
+*.user
+.vs/
+.vscode/
+*.suo
+*.idea/
